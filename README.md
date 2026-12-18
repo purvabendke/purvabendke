@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Purva Bendke - Data Science Portfolio Banner"/>
+  <img src="assets/banner.png" width="100%" alt="Purva Bendke Data Insights Banner"/>
 </p>
 
 <h1 align="center">Hi, I'm Purva Bendke 👋</h1>
