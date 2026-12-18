@@ -12,7 +12,7 @@
 <p align="center">
  Turning Data into Insights through Analytics, Machine Learning & Visualization.
 </p>
- <p align="center">>
+ <p align="center">
   Exploring the intersection of Technology, Data, Business & Management.
 </p>
 
