@@ -1,11 +1,17 @@
 
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Purva Bendke - Data Science Portfolio Banner"/>
+</p>
+
 <h1 align="center">Hi, I'm Purva Bendke 👋</h1>
 
 <h3 align="center">
-  BCA Honours Student | Aspiring Business & Data Analyst
+  Data Analyst | Aspiring Data Scientist | Python & Machine Learning Enthusiast
 </h3>
 
 <p align="center">
+ 
+ Turning Data into Insights through Analytics, Machine Learning & Visualization.
   Exploring the intersection of Technology, Data, Business & Management.
 </p>
 
@@ -50,35 +56,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-### 🏠 Riding-Hub
-A carpooling platform designed to facilitate shared rides.
-- PHP, MySQL, HTML, CSS, JavaScript
-
-### 🐾 Barks & Homes
-A dog adoption platform connecting potential adopters with dogs.
-- PHP, MySQL, HTML, CSS
-
-### 📊 Student Performance Prediction
-Machine Learning models to predict students' final academic scores.
-- Python, Linear Regression, Random Forest
-- MAE, RMSE, R² evaluation
-
-### 📚 BookVerse
-A Goodreads-based book visualization and analytics project.
-- Data Visualization, Analytics
-
-### 👥 Employee Attrition Prediction
-An ML-based HR Analytics framework to predict employee turnover.
-- Logistic Regression, Random Forest, SVM, Gradient Boosting
-- Research-oriented model evaluation
-
-### 🌍 AQI & Google Trends Analysis
-Exploring the relationship between air pollution and public attention.
-- Python, Statistical Analysis, OLS Regression
-
----
 
 ## 📑 Research Interests
 
