@@ -70,17 +70,27 @@
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=purvabendke&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=purvabendke&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<h2 align="center">📊 GitHub Analytics</h2>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=purvabendke&theme=tokyonight&hide_border=true" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=purvabendke&show_icons=true&theme=tokyonight&hide_border=true" />
+    </td>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=purvabendke&layout=compact&theme=tokyonight&hide_border=true" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://streak-stats.demolab.com?user=purvabendke&theme=tokyonight&hide_border=true" />
+    </td>
+    <td align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=purvabendke&theme=tokyonight&utcOffset=5.5" />
+    </td>
+  </tr>
+</table>
 
 ---
 
